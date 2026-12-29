@@ -1,0 +1,12 @@
+import tkinter as tk
+from tkinter import simpledialog
+
+root = tk.Tk()
+root.withdraw()
+
+naam = simpledialog.askstring("Input Box", "Apna naam btao:")
+
+if naam:
+    print("Namaste", naam)
+else:
+    print("Sorry, please fill your naam")
